@@ -1,0 +1,15 @@
+<illustration_list>
+阿斯特丽德.png
+爱丽丝.png
+安利埃特.png
+芙蕾.png
+火垂1.png
+火垂2.png
+索涅契卡1.png
+索涅契卡2.png
+夏洛特1.png
+夏洛特2.png
+夏洛特3.png
+夏洛特4.png
+伊吕里.png
+<illustration_list>
