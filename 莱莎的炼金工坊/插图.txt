@@ -1,10 +1,10 @@
 <illustration_list>
-莱莎1.png
+莱莎.png
+科洛蒂娅.png
+莉拉1png
+莉拉2.png
+吉洛.png
 科洛蒂娅2.png
-莉拉3png
-莉拉4.png
-吉洛5.png
-科洛蒂娅6.png
-派翠夏7.png
-赛莉8.png
+派翠夏.png
+赛莉.png
 <illustration_list>
