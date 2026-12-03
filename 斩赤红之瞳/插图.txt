@@ -1,0 +1,10 @@
+<illustration_list>
+艾斯德斯.png
+赤瞳1.png
+赤瞳2.png
+多特雅.png
+黑瞳.png
+玛茵.png
+切尔茜.png
+希尔.png
+</illustration_list>
