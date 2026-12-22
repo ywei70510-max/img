@@ -33,4 +33,10 @@
 宝珠娘娘10.png
 宝珠娘娘11.png
 宝珠娘娘12.png
+一毛钱1.png
+一毛钱2.png
+一毛钱3.png
+一毛钱4.png
+一毛钱5.png
+一毛钱6.png
 <illustration_list>
